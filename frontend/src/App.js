@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import './App.css';
 
-const API_URL = 'http://localhost:5000/api/tasks';
+const API_URL = 'https://task-tracker-backend-2k0l.onrender.com';
 
 function App() {
   const [tasks, setTasks] = useState([]);
